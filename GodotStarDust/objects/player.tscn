@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://hustobwyu7qp"]
+
+[ext_resource type="Texture2D" uid="uid://cdektl1d2lrk6" path="res://sprites/ship.png" id="1_eqqp1"]
+
+[sub_resource type="GDScript" id="GDScript_eqqp1"]
+resource_name = "player"
+script/source = "extends Area2D
+
+@export var speed = 120
+
+func _ready():
+	pass
+
+func _process(delta):
+	var rect: Rect2 = $Sprite2D.get_rect()
+	if Input.is_key_pressed(KEY_RIGHT):
+		position.x += speed * delta
+		if position.x > get_viewport_rect().size.x:
+			position.x = -rect.size.x
+	elif Input.is_key_pressed(KEY_LEFT):
+		position.x += -speed * delta
+		if position.x < 0 - rect.size.x:
+			position.x = get_viewport_rect().size.x
+		
+func _input(event):
+	if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_SPACE:
+		var shoot = preload(\"res://objects/shoot.tscn\").instantiate()
+		shoot.position = position
+		get_parent().add_child(shoot)
+"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bxedw"]
+size = Vector2(14.499176, 15.722973)
+
+[node name="Player" type="Area2D" unique_id=782654474]
+script = SubResource("GDScript_eqqp1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=202447486]
+texture = ExtResource("1_eqqp1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=815832409]
+position = Vector2(-0.3721161, 0.35479164)
+shape = SubResource("RectangleShape2D_bxedw")

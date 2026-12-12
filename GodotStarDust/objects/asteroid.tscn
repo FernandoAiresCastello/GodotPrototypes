@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://cutrmcrsgnffp"]
+
+[ext_resource type="Texture2D" uid="uid://cv3hw1wfomhor" path="res://sprites/rock.png" id="2_kdeco"]
+
+[sub_resource type="GDScript" id="GDScript_tm8fx"]
+resource_name = "asteroid"
+script/source = "extends Area2D
+
+var speed = 60.0
+
+func _ready():
+	position.y = 0
+	position.x = randf_range(
+		$Sprite2D.texture.get_width(), get_viewport_rect().size.x - $Sprite2D.texture.get_width())
+
+func _process(delta):
+	position.y += speed * delta
+	if position.y > get_viewport_rect().size.y:
+		queue_free()
+"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tm8fx"]
+size = Vector2(14.440735, 14.80558)
+
+[node name="Asteroid" type="Area2D" unique_id=1693911452 groups=["asteroids"]]
+script = SubResource("GDScript_tm8fx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1092975756]
+texture = ExtResource("2_kdeco")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1889600266]
+position = Vector2(0.11701965, 0.49055862)
+shape = SubResource("RectangleShape2D_tm8fx")
