@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://bsjc6qblekgku"]
+
+[ext_resource type="Texture2D" uid="uid://b73f4pnjjuj3j" path="res://sprites/0.png" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://oh4180i8k6ll" path="res://scenes/player.tscn" id="2_0wfyh"]
+[ext_resource type="AudioStream" uid="uid://bkdci08nd0p55" path="res://music/music.wav" id="3_sugp2"]
+[ext_resource type="PackedScene" uid="uid://cpb00vhdus12p" path="res://scenes/tree.tscn" id="4_jyhfs"]
+
+[sub_resource type="GDScript" id="GDScript_qhqgy"]
+script/source = "extends Node2D
+
+func _ready():
+	$AudioStreamPlayer2D.play()
+"
+
+[node name="Root" type="Node2D" unique_id=1404751898]
+script = SubResource("GDScript_qhqgy")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=254986994]
+position = Vector2(320, 236.75003)
+scale = Vector2(1.3545817, 0.9795322)
+texture = ExtResource("1_o5qli")
+
+[node name="Trees" type="Node" parent="." unique_id=206325843]
+
+[node name="Tree" parent="Trees" unique_id=829975617 instance=ExtResource("4_jyhfs")]
+position = Vector2(48, 64)
+
+[node name="Tree2" parent="Trees" unique_id=1636638032 instance=ExtResource("4_jyhfs")]
+position = Vector2(592, 96)
+
+[node name="Tree3" parent="Trees" unique_id=264018629 instance=ExtResource("4_jyhfs")]
+position = Vector2(88, 368)
+
+[node name="Tree4" parent="Trees" unique_id=583399153 instance=ExtResource("4_jyhfs")]
+position = Vector2(192, 440)
+
+[node name="Tree5" parent="Trees" unique_id=670657833 instance=ExtResource("4_jyhfs")]
+position = Vector2(232, 136)
+
+[node name="Tree6" parent="Trees" unique_id=138779039 instance=ExtResource("4_jyhfs")]
+position = Vector2(592, 400)
+
+[node name="Tree7" parent="Trees" unique_id=1809759343 instance=ExtResource("4_jyhfs")]
+position = Vector2(416, 352)
+
+[node name="Player" parent="." unique_id=369728773 instance=ExtResource("2_0wfyh")]
+z_index = 5
+position = Vector2(315, 241)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1974724148]
+stream = ExtResource("3_sugp2")
