@@ -5,6 +5,7 @@ extends Area2D
 @onready var speech = $SpeechBubble
 
 func _ready():
+	$AnimatedSprite2D.play()
 	speech.hide()
 
 	body_entered.connect(_on_body_entered)

@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://capvw4wuv7eog"
-path="res://.godot/imported/Monospace.ttf-aff824527f8b2665e0f0bdbc2349f3ff.fontdata"
+path="res://.godot/imported/Monospace.ttf-e16b893aa4a200921b3be13be9fd5d9b.fontdata"
 
 [deps]
 
-source_file="res://fonts/Monospace.ttf"
-dest_files=["res://.godot/imported/Monospace.ttf-aff824527f8b2665e0f0bdbc2349f3ff.fontdata"]
+source_file="res://Fonts/Monospace.ttf"
+dest_files=["res://.godot/imported/Monospace.ttf-e16b893aa4a200921b3be13be9fd5d9b.fontdata"]
 
 [params]
 

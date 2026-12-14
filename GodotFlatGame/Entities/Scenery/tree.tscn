@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cpb00vhdus12p"]
 
-[ext_resource type="Texture2D" uid="uid://c42foogb3r7b" path="res://sprites/6.png" id="1_avsvi"]
+[ext_resource type="Texture2D" uid="uid://c42foogb3r7b" path="res://Art/6.png" id="1_avsvi"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tbgi4"]
 radius = 16.0

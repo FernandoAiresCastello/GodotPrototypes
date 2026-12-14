@@ -1,0 +1,57 @@
+extends CharacterBody2D
+
+@export var max_speed = 200.0
+@export var acceleration = 800.0
+@export var deceleration = 1500.0
+
+@onready var camera = $Camera2D
+@onready var sprite = $AnimatedSprite2D
+
+func _ready():
+	$AnimatedSprite2D.play()
+
+func _physics_process(delta):
+	var direction = Input.get_vector(
+		"ui_left", "ui_right",
+		"ui_up", "ui_down"
+	)
+
+	if direction != Vector2.ZERO:
+		velocity = velocity.move_toward(
+			direction * max_speed,
+			acceleration * delta
+		)
+	else:
+		velocity = velocity.move_toward(
+			Vector2.ZERO,
+			deceleration * delta
+		)
+
+	move_and_slide()
+	keep_within_camera_limits()
+	
+func keep_within_camera_limits() -> void:
+	var half_size = get_sprite_half_size()
+
+	position.x = clampf(
+		position.x,
+		camera.limit_left + half_size.x,
+		camera.limit_right - half_size.x
+	)
+
+	position.y = clampf(
+		position.y,
+		camera.limit_top + half_size.y,
+		camera.limit_bottom - half_size.y
+	)
+	
+func get_sprite_half_size() -> Vector2:
+	var frames = sprite.sprite_frames
+	var max_size = Vector2.ZERO
+
+	for i in frames.get_frame_count(sprite.animation):
+		var size = frames.get_frame_texture(sprite.animation, i).get_size()
+		max_size.x = maxf(max_size.x, size.x)
+		max_size.y = maxf(max_size.y, size.y)
+
+	return max_size * sprite.scale / 2.0
