@@ -6,5 +6,5 @@
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=8646554]
 position = Vector2(-2.0000153, -4.0000305)
-scale = Vector2(0.13751154, 0.13048017)
+scale = Vector2(0.13, 0.13)
 texture = ExtResource("1_e1kak")

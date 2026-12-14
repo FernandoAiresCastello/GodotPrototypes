@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bbinatr6v1jh7" path="res://scenes/grass.tscn" id="2_tbgi4"]
 [ext_resource type="AudioStream" uid="uid://bkdci08nd0p55" path="res://music/music.wav" id="3_sugp2"]
 [ext_resource type="PackedScene" uid="uid://cpb00vhdus12p" path="res://scenes/tree.tscn" id="4_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://bghmx47buvnrk" path="res://scenes/npc.tscn" id="6_tefeu"]
 
 [sub_resource type="GDScript" id="GDScript_qhqgy"]
 script/source = "extends Node2D
@@ -16,10 +17,16 @@ func _ready():
 [node name="Root" type="Node2D" unique_id=1404751898]
 script = SubResource("GDScript_qhqgy")
 
-[node name="Background" type="Sprite2D" parent="." unique_id=254986994]
-position = Vector2(320, 236.75003)
-scale = Vector2(1.3545817, 0.9795322)
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1974724148]
+stream = ExtResource("3_sugp2")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1893765540]
+offset_left = -366.0
+offset_top = -221.0
+offset_right = 1014.0
+offset_bottom = 735.0
 texture = ExtResource("1_o5qli")
+stretch_mode = 1
 
 [node name="Grass" type="Node2D" parent="." unique_id=1482410978]
 
@@ -79,6 +86,74 @@ metadata/_scene_painted = true
 position = Vector2(298.16882, 267.30652)
 metadata/_scene_painted = true
 
+[node name="Grass20" parent="Grass" unique_id=1672604518 instance=ExtResource("2_tbgi4")]
+position = Vector2(-52, 9)
+metadata/_scene_painted = true
+
+[node name="Grass21" parent="Grass" unique_id=917460660 instance=ExtResource("2_tbgi4")]
+position = Vector2(-239, 141)
+metadata/_scene_painted = true
+
+[node name="Grass22" parent="Grass" unique_id=1592890640 instance=ExtResource("2_tbgi4")]
+position = Vector2(-119, 323)
+metadata/_scene_painted = true
+
+[node name="Grass23" parent="Grass" unique_id=118615552 instance=ExtResource("2_tbgi4")]
+position = Vector2(-276, 565)
+metadata/_scene_painted = true
+
+[node name="Grass24" parent="Grass" unique_id=1172070376 instance=ExtResource("2_tbgi4")]
+position = Vector2(-59, 626)
+metadata/_scene_painted = true
+
+[node name="Grass25" parent="Grass" unique_id=1595154075 instance=ExtResource("2_tbgi4")]
+position = Vector2(291, 538)
+metadata/_scene_painted = true
+
+[node name="Grass26" parent="Grass" unique_id=1919699732 instance=ExtResource("2_tbgi4")]
+position = Vector2(515, 615)
+metadata/_scene_painted = true
+
+[node name="Grass27" parent="Grass" unique_id=50473472 instance=ExtResource("2_tbgi4")]
+position = Vector2(906, 656)
+metadata/_scene_painted = true
+
+[node name="Grass28" parent="Grass" unique_id=58591666 instance=ExtResource("2_tbgi4")]
+position = Vector2(781, 559)
+metadata/_scene_painted = true
+
+[node name="Grass29" parent="Grass" unique_id=1636949011 instance=ExtResource("2_tbgi4")]
+position = Vector2(869, 315)
+metadata/_scene_painted = true
+
+[node name="Grass30" parent="Grass" unique_id=461318997 instance=ExtResource("2_tbgi4")]
+position = Vector2(767, 85)
+metadata/_scene_painted = true
+
+[node name="Grass31" parent="Grass" unique_id=107722270 instance=ExtResource("2_tbgi4")]
+position = Vector2(872, -94)
+metadata/_scene_painted = true
+
+[node name="Grass32" parent="Grass" unique_id=2094611158 instance=ExtResource("2_tbgi4")]
+position = Vector2(872, -95)
+metadata/_scene_painted = true
+
+[node name="Grass33" parent="Grass" unique_id=1176076358 instance=ExtResource("2_tbgi4")]
+position = Vector2(259, -79)
+metadata/_scene_painted = true
+
+[node name="Grass34" parent="Grass" unique_id=148731325 instance=ExtResource("2_tbgi4")]
+position = Vector2(-189, -114)
+metadata/_scene_painted = true
+
+[node name="Grass35" parent="Grass" unique_id=94538881 instance=ExtResource("2_tbgi4")]
+position = Vector2(691, -114)
+metadata/_scene_painted = true
+
+[node name="Grass36" parent="Grass" unique_id=830298540 instance=ExtResource("2_tbgi4")]
+position = Vector2(691, -115)
+metadata/_scene_painted = true
+
 [node name="Trees" type="Node2D" parent="." unique_id=458438153]
 
 [node name="Tree" parent="Trees" unique_id=829975617 instance=ExtResource("4_jyhfs")]
@@ -130,9 +205,13 @@ metadata/_scene_painted = true
 position = Vector2(465.712, 68.208115)
 metadata/_scene_painted = true
 
-[node name="Player" parent="." unique_id=369728773 instance=ExtResource("2_0wfyh")]
+[node name="Player" parent="." unique_id=369728773 groups=["player"] instance=ExtResource("2_0wfyh")]
 z_index = 5
 position = Vector2(315, 241)
 
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1974724148]
-stream = ExtResource("3_sugp2")
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1583619945]
+zoom = Vector2(1.5, 1.5)
+
+[node name="Npc" parent="." unique_id=542092149 instance=ExtResource("6_tefeu")]
+position = Vector2(154, 197)
+dialog = "Hello! I am here for testing the videogame! Do you like it?"

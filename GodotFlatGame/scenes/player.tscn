@@ -58,7 +58,7 @@ radius = 19.026299
 script = SubResource("GDScript_sugp2")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=397595615]
-scale = Vector2(0.1403346, 0.1403346)
+scale = Vector2(0.13, 0.13)
 sprite_frames = SubResource("SpriteFrames_tuyoq")
 frame_progress = 0.6740122
 
