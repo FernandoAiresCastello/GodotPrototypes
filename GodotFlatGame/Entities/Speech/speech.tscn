@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://kmvowkouasua"]
 
 [ext_resource type="Script" uid="uid://d0hmijhwamo3k" path="res://Entities/Speech/speech.gd" id="1_t88fi"]
-[ext_resource type="FontFile" uid="uid://capvw4wuv7eog" path="res://Fonts/Monospace.ttf" id="2_302jj"]
+[ext_resource type="FontFile" uid="uid://cjt2xwnnhjbh2" path="res://Fonts/intellivision.ttf" id="2_t88fi"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vhiwt"]
 bg_color = Color(0.875, 0.875, 0.875, 1)
@@ -10,14 +10,14 @@ border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
 border_color = Color(0, 0, 0, 1)
-expand_margin_left = 8.0
-expand_margin_top = 8.0
-expand_margin_right = 8.0
-expand_margin_bottom = 8.0
+expand_margin_left = 4.0
+expand_margin_top = 4.0
+expand_margin_right = 4.0
+expand_margin_bottom = 4.0
 anti_aliasing = false
 
 [node name="Speech" type="PanelContainer" unique_id=79752704]
-offset_right = 48.0
+offset_right = 69.0
 offset_bottom = 21.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_vhiwt")
 script = ExtResource("1_t88fi")
@@ -26,8 +26,8 @@ script = ExtResource("1_t88fi")
 custom_minimum_size = Vector2(1, 0)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.00390625, 0.00390625, 0.00390625, 1)
-theme_override_fonts/font = ExtResource("2_302jj")
-theme_override_font_sizes/font_size = 12
+theme_override_fonts/font = ExtResource("2_t88fi")
+theme_override_font_sizes/font_size = 8
 text = "Test"
 horizontal_alignment = 1
 vertical_alignment = 1

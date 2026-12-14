@@ -1,17 +1,17 @@
 extends CharacterBody2D
 
-@export var max_speed = 200.0
-@export var acceleration = 800.0
-@export var deceleration = 1500.0
+@export var max_speed: float = 200.0
+@export var acceleration: float = 800.0
+@export var deceleration: float = 1500.0
 
-@onready var camera = $Camera2D
-@onready var sprite = $AnimatedSprite2D
+@onready var camera: Camera2D = $Camera2D
+@onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 
-func _ready():
+func _ready() -> void:
 	$AnimatedSprite2D.play()
 
-func _physics_process(delta):
-	var direction = Input.get_vector(
+func _physics_process(delta: float) -> void:
+	var direction: Vector2 = Input.get_vector(
 		"ui_left", "ui_right",
 		"ui_up", "ui_down"
 	)
@@ -31,7 +31,7 @@ func _physics_process(delta):
 	keep_within_camera_limits()
 	
 func keep_within_camera_limits() -> void:
-	var half_size = get_sprite_half_size()
+	var half_size: Vector2 = get_sprite_half_size()
 
 	position.x = clampf(
 		position.x,
@@ -46,11 +46,11 @@ func keep_within_camera_limits() -> void:
 	)
 	
 func get_sprite_half_size() -> Vector2:
-	var frames = sprite.sprite_frames
-	var max_size = Vector2.ZERO
+	var frames: SpriteFrames = sprite.sprite_frames
+	var max_size: Vector2 = Vector2.ZERO
 
 	for i in frames.get_frame_count(sprite.animation):
-		var size = frames.get_frame_texture(sprite.animation, i).get_size()
+		var size: Vector2 = frames.get_frame_texture(sprite.animation, i).get_size()
 		max_size.x = maxf(max_size.x, size.x)
 		max_size.y = maxf(max_size.y, size.y)
 
