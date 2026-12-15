@@ -1,14 +1,25 @@
 extends CharacterBody2D
 
-@export var max_speed: float = 200.0
+@export var max_speed: float = 100.0
 @export var acceleration: float = 800.0
 @export var deceleration: float = 1500.0
 
 @onready var camera: Camera2D = $Camera2D
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
+@onready var pompom_counter: Label = %PompomCounter
+
+var pompoms_met: int = 0
+@onready var pompoms_count: int = get_tree().get_nodes_in_group("pompom").size();
 
 func _ready() -> void:
 	$AnimatedSprite2D.play()
+
+func meet_pompom(pompom: Npc) -> void:
+	if (pompom.met_player):
+		return
+	pompoms_met += 1
+	pompom_counter.show()
+	pompom_counter.text = "Pompoms met: %d/%d" % [pompoms_met, pompoms_count]
 
 func _physics_process(delta: float) -> void:
 	var direction: Vector2 = Input.get_vector(

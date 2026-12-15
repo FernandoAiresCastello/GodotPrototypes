@@ -1,8 +1,12 @@
 extends Area2D
+class_name Npc
 
 @export_multiline var dialog: String = "Hello!"
 
 @onready var speech: PanelContainer = $SpeechBubble
+@onready var player: CharacterBody2D = %Player
+
+var met_player: bool = false
 
 func _ready() -> void:
 	$AnimatedSprite2D.play()
@@ -14,6 +18,8 @@ func _ready() -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("player"):
 		speech.show_message(dialog)
+		player.meet_pompom(self)
+		met_player = true
 
 func _on_body_exited(body: Node2D) -> void:
 	if body.is_in_group("player"):
