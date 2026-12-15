@@ -17,17 +17,17 @@ func _ready() -> void:
 	body_entered.connect(_on_body_entered)
 	body_exited.connect(_on_body_exited)
 
+
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("player"):
 		if is_chief and player.met_all_pompoms():
-			speech.show_message("Wowza! You've met all pompom friends! I am impressed! Goodbye!")
-			await get_tree().create_timer(5.0).timeout
-			get_tree().quit()
+			get_tree().change_scene_to_file("res://Levels/Ending/ending.tscn")
 		else:
 			speech.show_message(dialog)
 			if not met_player:
 				met_player = true
 				player.meet_pompom()
+
 
 func _on_body_exited(body: Node2D) -> void:
 	if body.is_in_group("player"):

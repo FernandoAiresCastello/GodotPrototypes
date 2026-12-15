@@ -47,7 +47,7 @@ stretch_mode = 1
 unique_name_in_owner = true
 z_index = 5
 position = Vector2(315, 241)
-max_speed = 300.0
+max_speed = 150.0
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1583619945]
 zoom = Vector2(1.5, 1.5)
@@ -55,10 +55,6 @@ limit_left = -1150
 limit_top = -910
 limit_right = 1980
 limit_bottom = 1350
-
-[node name="Grass24" parent="Player/Camera2D" unique_id=1672604518 instance=ExtResource("4_42hun")]
-position = Vector2(1600, 491)
-metadata/_scene_painted = true
 
 [node name="Grass" type="Node2D" parent="." unique_id=1482410978]
 
@@ -302,6 +298,58 @@ metadata/_scene_painted = true
 position = Vector2(-980.0158, -71.89142)
 metadata/_scene_painted = true
 
+[node name="Grass66" parent="Grass" unique_id=1672604518 instance=ExtResource("4_42hun")]
+position = Vector2(1915, 732)
+metadata/_scene_painted = true
+
+[node name="Scenery" type="Node2D" parent="." unique_id=1231994431]
+
+[node name="16" type="Sprite2D" parent="Scenery" unique_id=1119957260]
+position = Vector2(813, -666)
+scale = Vector2(0.361167, 0.361167)
+texture = ExtResource("10_s64ld")
+flip_h = true
+
+[node name="15" type="Sprite2D" parent="Scenery" unique_id=409962379]
+position = Vector2(1392, 916)
+scale = Vector2(0.33501002, 0.33501008)
+texture = ExtResource("10_s64ld")
+
+[node name="19" type="Sprite2D" parent="Scenery" unique_id=13173003]
+position = Vector2(1593, 34)
+scale = Vector2(0.1605664, 0.16056633)
+texture = ExtResource("11_0e5br")
+
+[node name="18" type="Sprite2D" parent="Scenery" unique_id=1496913520]
+position = Vector2(-349, -582)
+scale = Vector2(0.19254501, 0.19254497)
+texture = ExtResource("11_0e5br")
+
+[node name="17" type="Sprite2D" parent="Scenery" unique_id=61718769]
+position = Vector2(-681.99994, 821.00006)
+scale = Vector2(0.20045048, 0.20045045)
+texture = ExtResource("11_0e5br")
+
+[node name="20" type="Sprite2D" parent="Scenery" unique_id=1880288179]
+position = Vector2(-819, 510.00006)
+scale = Vector2(0.20045048, 0.20045045)
+texture = ExtResource("11_0e5br")
+
+[node name="21" type="Sprite2D" parent="Scenery" unique_id=631022231]
+position = Vector2(-910, 664)
+scale = Vector2(0.20045048, 0.20045045)
+texture = ExtResource("11_0e5br")
+
+[node name="22" type="Sprite2D" parent="Scenery" unique_id=1635674828]
+position = Vector2(-567.99994, 590.00006)
+scale = Vector2(0.20045048, 0.20045045)
+texture = ExtResource("11_0e5br")
+
+[node name="23" type="Sprite2D" parent="Scenery" unique_id=2097473044]
+position = Vector2(-990, 299.00006)
+scale = Vector2(0.20045048, 0.20045045)
+texture = ExtResource("11_0e5br")
+
 [node name="Trees" type="Node2D" parent="." unique_id=458438153]
 
 [node name="Tree" parent="Trees" unique_id=829975617 instance=ExtResource("5_s64ld")]
@@ -525,7 +573,7 @@ position = Vector2(-282, -233)
 dialog = "Shoot! I have been discovered! This is embarassing for pompom! Yeaaauuuughhh!!!"
 
 [node name="Npc10" parent="Npcs" unique_id=487418321 instance=ExtResource("9_ps7fb")]
-position = Vector2(1700, 1053)
+position = Vector2(1459, 911)
 dialog = "What? I am not a pompom"
 
 [node name="Npc9" parent="Npcs" unique_id=913292490 groups=["pompom"] instance=ExtResource("7_dsjo7")]
@@ -535,31 +583,3 @@ dialog = "Ayayay! Yes! I am a pompom! The cutest pompom in fact! Heehee! *blushe
 [node name="Npc11" parent="Npcs" unique_id=844967902 groups=["pompom"] instance=ExtResource("7_dsjo7")]
 position = Vector2(963, 152)
 dialog = "Opa! Meep meep! We pompoms love to meep meep! Let's go with fun!"
-
-[node name="Scenery" type="Node2D" parent="." unique_id=1231994431]
-
-[node name="15" type="Sprite2D" parent="Scenery" unique_id=409962379]
-position = Vector2(1392, 916)
-scale = Vector2(0.33501002, 0.33501008)
-texture = ExtResource("10_s64ld")
-
-[node name="16" type="Sprite2D" parent="Scenery" unique_id=1119957260]
-position = Vector2(823, -671)
-scale = Vector2(0.361167, 0.361167)
-texture = ExtResource("10_s64ld")
-flip_h = true
-
-[node name="19" type="Sprite2D" parent="Scenery" unique_id=13173003]
-position = Vector2(1593, 34)
-scale = Vector2(0.1605664, 0.16056633)
-texture = ExtResource("11_0e5br")
-
-[node name="18" type="Sprite2D" parent="Scenery" unique_id=1496913520]
-position = Vector2(-349, -582)
-scale = Vector2(0.19254501, 0.19254497)
-texture = ExtResource("11_0e5br")
-
-[node name="17" type="Sprite2D" parent="Scenery" unique_id=61718769]
-position = Vector2(-681.99994, 821.00006)
-scale = Vector2(0.20045048, 0.20045045)
-texture = ExtResource("11_0e5br")

@@ -15,14 +15,27 @@ var pompoms_met: int = 0
 func _ready() -> void:
 	$AnimatedSprite2D.play()
 
+
 func meet_pompom() -> void:
 	pompoms_met += 1
-	pompom_counter.show()
-	pompom_counter.text = "%d/%d" % [pompoms_met, pompoms_count]
+	update_pompom_counter()
+
 
 func met_all_pompoms() -> bool:
 	return pompoms_met == pompoms_count
 
+
+func _input(event: InputEvent) -> void:
+	if event is InputEventKey and event.pressed and event.keycode == KEY_F1:
+		pompoms_met = pompoms_count
+		update_pompom_counter()
+
+	
+func update_pompom_counter() -> void:
+	pompom_counter.show()
+	pompom_counter.text = "%d/%d" % [pompoms_met, pompoms_count]
+
+	
 func _physics_process(delta: float) -> void:
 	var direction: Vector2 = Input.get_vector(
 		"ui_left", "ui_right",
@@ -41,8 +54,11 @@ func _physics_process(delta: float) -> void:
 		)
 
 	move_and_slide()
-	keep_within_camera_limits()
 	
+	if camera != null:
+		keep_within_camera_limits()
+	
+
 func keep_within_camera_limits() -> void:
 	var half_size: Vector2 = get_sprite_half_size()
 
@@ -57,7 +73,8 @@ func keep_within_camera_limits() -> void:
 		camera.limit_top + half_size.y,
 		camera.limit_bottom - half_size.y
 	)
-	
+
+
 func get_sprite_half_size() -> Vector2:
 	var frames: SpriteFrames = sprite.sprite_frames
 	var max_size: Vector2 = Vector2.ZERO
