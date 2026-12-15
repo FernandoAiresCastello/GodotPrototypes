@@ -8,6 +8,7 @@ class_name Player
 @onready var camera: Camera2D = $Camera2D
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var pompom_counter: Label = %PompomCounter
+@onready var final_label: Label = %FinalLabel
 
 var pompoms_met: int = 0
 @onready var pompoms_count: int = get_tree().get_nodes_in_group("pompom").size();
@@ -34,6 +35,8 @@ func _input(event: InputEvent) -> void:
 func update_pompom_counter() -> void:
 	pompom_counter.show()
 	pompom_counter.text = "%d/%d" % [pompoms_met, pompoms_count]
+	if met_all_pompoms():
+		final_label.show()
 
 	
 func _physics_process(delta: float) -> void:

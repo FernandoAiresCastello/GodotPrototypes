@@ -17,6 +17,19 @@ script = ExtResource("1_wwusm")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1670116584]
 
+[node name="FinalLabel" type="Label" parent="CanvasLayer" unique_id=1496302415]
+unique_name_in_owner = true
+visible = false
+offset_left = 134.0
+offset_top = 17.0
+offset_right = 231.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.40784314)
+theme_override_fonts/font = ExtResource("5_1xcqy")
+theme_override_font_sizes/font_size = 16
+text = "Talk to the pompom chief!"
+
 [node name="PompomCounter" type="Label" parent="CanvasLayer" unique_id=1807783691]
 unique_name_in_owner = true
 visible = false
@@ -33,6 +46,7 @@ text = "Score"
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1974724148]
 stream = ExtResource("2_1xcqy")
 volume_db = 6.0
+autoplay = true
 max_distance = 4096.0
 
 [node name="Background" type="TextureRect" parent="." unique_id=1893765540]

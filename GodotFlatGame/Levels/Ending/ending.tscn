@@ -2,12 +2,19 @@
 
 [ext_resource type="Script" uid="uid://jbc30fh5o0x2" path="res://Levels/Ending/ending.gd" id="1_17www"]
 [ext_resource type="Texture2D" uid="uid://b73f4pnjjuj3j" path="res://Art/0.png" id="1_wwknc"]
+[ext_resource type="AudioStream" uid="uid://cird27prnlv7d" path="res://Music/ending.wav" id="2_r2j2t"]
 [ext_resource type="FontFile" uid="uid://cjt2xwnnhjbh2" path="res://Fonts/intellivision.ttf" id="3_8i5ty"]
 [ext_resource type="PackedScene" uid="uid://bghmx47buvnrk" path="res://Entities/Npc/npc.tscn" id="4_6xvjp"]
 [ext_resource type="PackedScene" uid="uid://oh4180i8k6ll" path="res://Entities/Player/player.tscn" id="6_4rok5"]
 
 [node name="Ending" type="Node2D" unique_id=408656934]
 script = ExtResource("1_17www")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1337789301]
+stream = ExtResource("2_r2j2t")
+volume_db = 10.8
+autoplay = true
+max_distance = 4096.0
 
 [node name="Background" type="TextureRect" parent="." unique_id=1041603771]
 offset_left = -1160.0
