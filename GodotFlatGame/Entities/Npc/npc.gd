@@ -1,10 +1,11 @@
 extends Area2D
-class_name Npc2
+class_name Npc
 
 @export_multiline var dialog: String = "Hello!"
+@export var is_chief: bool = false
 
 @onready var speech: PanelContainer = $SpeechBubble
-@onready var player: CharacterBody2D = %Player
+@onready var player: Player = %Player
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 
 var met_player: bool = false
@@ -18,10 +19,15 @@ func _ready() -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("player"):
-		speech.show_message(dialog)
-		if not met_player:
-			met_player = true
-			player.meet_pompom()
+		if is_chief and player.met_all_pompoms():
+			speech.show_message("Wowza! You've met all pompom friends! I am impressed! Goodbye!")
+			await get_tree().create_timer(5.0).timeout
+			get_tree().quit()
+		else:
+			speech.show_message(dialog)
+			if not met_player:
+				met_player = true
+				player.meet_pompom()
 
 func _on_body_exited(body: Node2D) -> void:
 	if body.is_in_group("player"):

@@ -1,5 +1,5 @@
 extends Area2D
-class_name Npc
+class_name Npc2
 
 @export_multiline var dialog: String = "Hello!"
 

@@ -1,4 +1,5 @@
 extends CharacterBody2D
+class_name Player
 
 @export var max_speed: float = 100.0
 @export var acceleration: float = 800.0
@@ -18,6 +19,9 @@ func meet_pompom() -> void:
 	pompoms_met += 1
 	pompom_counter.show()
 	pompom_counter.text = "%d/%d" % [pompoms_met, pompoms_count]
+
+func met_all_pompoms() -> bool:
+	return pompoms_met == pompoms_count
 
 func _physics_process(delta: float) -> void:
 	var direction: Vector2 = Input.get_vector(

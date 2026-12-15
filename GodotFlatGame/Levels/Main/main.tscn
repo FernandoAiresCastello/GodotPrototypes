@@ -47,7 +47,7 @@ stretch_mode = 1
 unique_name_in_owner = true
 z_index = 5
 position = Vector2(315, 241)
-max_speed = 150.0
+max_speed = 300.0
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1583619945]
 zoom = Vector2(1.5, 1.5)
@@ -493,7 +493,8 @@ metadata/_scene_painted = true
 
 [node name="Npc" parent="Npcs" unique_id=542092149 groups=["pompom"] instance=ExtResource("7_dsjo7")]
 position = Vector2(154, 197)
-dialog = "Hiya! I am a pompom! Find my friends! Give hello! Hurry up, they're a waiting!"
+dialog = "Hiya! I am the pompom chief! Find my friends! Give hello! Hurry up, they're a waiting!"
+is_chief = true
 
 [node name="Npc2" parent="Npcs" unique_id=318450183 groups=["pompom"] instance=ExtResource("7_dsjo7")]
 position = Vector2(770, 1297)
