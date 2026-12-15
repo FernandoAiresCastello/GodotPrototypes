@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://kmvowkouasua"]
 
 [ext_resource type="Script" uid="uid://d0hmijhwamo3k" path="res://Entities/Speech/speech.gd" id="1_t88fi"]
-[ext_resource type="FontFile" uid="uid://cjt2xwnnhjbh2" path="res://Fonts/intellivision.ttf" id="2_t88fi"]
+[ext_resource type="FontFile" uid="uid://dbank0bwvjrla" path="res://Fonts/PetMe.ttf" id="2_t88fi"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vhiwt"]
 bg_color = Color(0.875, 0.875, 0.875, 1)

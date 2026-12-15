@@ -25,12 +25,6 @@ func meet_pompom() -> void:
 func met_all_pompoms() -> bool:
 	return pompoms_met == pompoms_count
 
-
-func _input(event: InputEvent) -> void:
-	if event is InputEventKey and event.pressed and event.keycode == KEY_F1:
-		pompoms_met = pompoms_count
-		update_pompom_counter()
-
 	
 func update_pompom_counter() -> void:
 	pompom_counter.show()

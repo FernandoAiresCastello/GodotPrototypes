@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://dd08rurcpo0vp" path="res://Levels/Main/main.gd" id="1_wwusm"]
 [ext_resource type="AudioStream" uid="uid://bkdci08nd0p55" path="res://Music/music.wav" id="2_1xcqy"]
+[ext_resource type="FontFile" uid="uid://dbank0bwvjrla" path="res://Fonts/PetMe.ttf" id="2_s64ld"]
 [ext_resource type="Texture2D" uid="uid://b73f4pnjjuj3j" path="res://Art/0.png" id="3_wwusm"]
 [ext_resource type="PackedScene" uid="uid://bbinatr6v1jh7" path="res://Entities/Scenery/grass.tscn" id="4_42hun"]
-[ext_resource type="FontFile" uid="uid://cjt2xwnnhjbh2" path="res://Fonts/intellivision.ttf" id="5_1xcqy"]
 [ext_resource type="PackedScene" uid="uid://cpb00vhdus12p" path="res://Entities/Scenery/tree.tscn" id="5_s64ld"]
 [ext_resource type="PackedScene" uid="uid://oh4180i8k6ll" path="res://Entities/Player/player.tscn" id="6_0e5br"]
 [ext_resource type="PackedScene" uid="uid://bghmx47buvnrk" path="res://Entities/Npc/npc.tscn" id="7_dsjo7"]
@@ -24,9 +24,8 @@ offset_left = 134.0
 offset_top = 17.0
 offset_right = 231.0
 offset_bottom = 40.0
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.40784314)
-theme_override_fonts/font = ExtResource("5_1xcqy")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_s64ld")
 theme_override_font_sizes/font_size = 16
 text = "Talk to the pompom chief!"
 
@@ -37,9 +36,8 @@ offset_left = 19.0
 offset_top = 17.0
 offset_right = 116.0
 offset_bottom = 40.0
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.40784314)
-theme_override_fonts/font = ExtResource("5_1xcqy")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_s64ld")
 theme_override_font_sizes/font_size = 16
 text = "Score"
 

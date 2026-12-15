@@ -10,10 +10,12 @@ config_version=5
 
 [application]
 
-config/name="GodotFlatGame"
-run/main_scene="uid://bsjc6qblekgku"
+config/name="Pompom Quest"
+run/main_scene="uid://dfdmlge12kayy"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-config/icon="res://icon.svg"
+boot_splash/show_image=false
+config/icon="uid://bf4ytb5wol30u"
+config/windows_native_icon="res://Art/icon.ico"
 
 [debug]
 
@@ -23,9 +25,6 @@ gdscript/warnings/untyped_declaration=2
 
 window/size/viewport_width=640
 window/size/viewport_height=480
-window/size/mode=2
-window/size/window_width_override=800
-window/size/window_height_override=600
 window/stretch/mode="canvas_items"
 
 [gui]

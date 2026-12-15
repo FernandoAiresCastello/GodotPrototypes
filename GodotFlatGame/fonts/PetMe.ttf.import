@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://capvw4wuv7eog"
-path="res://.godot/imported/Monospace.ttf-e16b893aa4a200921b3be13be9fd5d9b.fontdata"
+uid="uid://dbank0bwvjrla"
+path="res://.godot/imported/PetMe.ttf-85f75586648bd3719ea74c9f5dfc48cc.fontdata"
 
 [deps]
 
-source_file="res://Fonts/Monospace.ttf"
-dest_files=["res://.godot/imported/Monospace.ttf-e16b893aa4a200921b3be13be9fd5d9b.fontdata"]
+source_file="res://Fonts/PetMe.ttf"
+dest_files=["res://.godot/imported/PetMe.ttf-85f75586648bd3719ea74c9f5dfc48cc.fontdata"]
 
 [params]
 
