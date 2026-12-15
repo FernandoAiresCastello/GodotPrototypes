@@ -14,12 +14,10 @@ var pompoms_met: int = 0
 func _ready() -> void:
 	$AnimatedSprite2D.play()
 
-func meet_pompom(pompom: Npc) -> void:
-	if (pompom.met_player):
-		return
+func meet_pompom() -> void:
 	pompoms_met += 1
 	pompom_counter.show()
-	pompom_counter.text = "Pompoms met: %d/%d" % [pompoms_met, pompoms_count]
+	pompom_counter.text = "%d/%d" % [pompoms_met, pompoms_count]
 
 func _physics_process(delta: float) -> void:
 	var direction: Vector2 = Input.get_vector(

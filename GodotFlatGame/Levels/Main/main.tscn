@@ -8,6 +8,9 @@
 [ext_resource type="PackedScene" uid="uid://cpb00vhdus12p" path="res://Entities/Scenery/tree.tscn" id="5_s64ld"]
 [ext_resource type="PackedScene" uid="uid://oh4180i8k6ll" path="res://Entities/Player/player.tscn" id="6_0e5br"]
 [ext_resource type="PackedScene" uid="uid://bghmx47buvnrk" path="res://Entities/Npc/npc.tscn" id="7_dsjo7"]
+[ext_resource type="PackedScene" uid="uid://5nlvcmq6mm8i" path="res://Entities/Npc2/npc2.tscn" id="9_ps7fb"]
+[ext_resource type="Texture2D" uid="uid://d38hgb5lv4hls" path="res://Art/15.png" id="10_s64ld"]
+[ext_resource type="Texture2D" uid="uid://b1o4myhi4a0v0" path="res://Art/17.png" id="11_0e5br"]
 
 [node name="Root" type="Node2D" unique_id=1404751898]
 script = ExtResource("1_wwusm")
@@ -19,13 +22,13 @@ unique_name_in_owner = true
 visible = false
 offset_left = 19.0
 offset_top = 17.0
-offset_right = 211.0
+offset_right = 116.0
 offset_bottom = 40.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.40784314)
 theme_override_fonts/font = ExtResource("5_1xcqy")
-theme_override_font_sizes/font_size = 12
-text = "Pompoms met: 0/0"
+theme_override_font_sizes/font_size = 16
+text = "Score"
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1974724148]
 stream = ExtResource("2_1xcqy")
@@ -44,7 +47,7 @@ stretch_mode = 1
 unique_name_in_owner = true
 z_index = 5
 position = Vector2(315, 241)
-max_speed = 300.0
+max_speed = 150.0
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1583619945]
 zoom = Vector2(1.5, 1.5)
@@ -54,7 +57,7 @@ limit_right = 1980
 limit_bottom = 1350
 
 [node name="Grass24" parent="Player/Camera2D" unique_id=1672604518 instance=ExtResource("4_42hun")]
-position = Vector2(1917.3323, 239.99426)
+position = Vector2(1600, 491)
 metadata/_scene_painted = true
 
 [node name="Grass" type="Node2D" parent="." unique_id=1482410978]
@@ -152,7 +155,7 @@ position = Vector2(1845, 1113)
 metadata/_scene_painted = true
 
 [node name="Grass29" parent="Grass" unique_id=1636949011 instance=ExtResource("4_42hun")]
-position = Vector2(1254, 937)
+position = Vector2(1094, 974)
 metadata/_scene_painted = true
 
 [node name="Grass30" parent="Grass" unique_id=461318997 instance=ExtResource("4_42hun")]
@@ -519,3 +522,43 @@ dialog = "Helo stranger! We pompoms are a happy bunch! We stick together no matt
 [node name="Npc8" parent="Npcs" unique_id=1604655534 groups=["pompom"] instance=ExtResource("7_dsjo7")]
 position = Vector2(-282, -233)
 dialog = "Shoot! I have been discovered! This is embarassing for pompom! Yeaaauuuughhh!!!"
+
+[node name="Npc10" parent="Npcs" unique_id=487418321 instance=ExtResource("9_ps7fb")]
+position = Vector2(1700, 1053)
+dialog = "What? I am not a pompom"
+
+[node name="Npc9" parent="Npcs" unique_id=913292490 groups=["pompom"] instance=ExtResource("7_dsjo7")]
+position = Vector2(436, -214)
+dialog = "Ayayay! Yes! I am a pompom! The cutest pompom in fact! Heehee! *blushes*"
+
+[node name="Npc11" parent="Npcs" unique_id=844967902 groups=["pompom"] instance=ExtResource("7_dsjo7")]
+position = Vector2(963, 152)
+dialog = "Opa! Meep meep! We pompoms love to meep meep! Let's go with fun!"
+
+[node name="Scenery" type="Node2D" parent="." unique_id=1231994431]
+
+[node name="15" type="Sprite2D" parent="Scenery" unique_id=409962379]
+position = Vector2(1392, 916)
+scale = Vector2(0.33501002, 0.33501008)
+texture = ExtResource("10_s64ld")
+
+[node name="16" type="Sprite2D" parent="Scenery" unique_id=1119957260]
+position = Vector2(823, -671)
+scale = Vector2(0.361167, 0.361167)
+texture = ExtResource("10_s64ld")
+flip_h = true
+
+[node name="19" type="Sprite2D" parent="Scenery" unique_id=13173003]
+position = Vector2(1593, 34)
+scale = Vector2(0.1605664, 0.16056633)
+texture = ExtResource("11_0e5br")
+
+[node name="18" type="Sprite2D" parent="Scenery" unique_id=1496913520]
+position = Vector2(-349, -582)
+scale = Vector2(0.19254501, 0.19254497)
+texture = ExtResource("11_0e5br")
+
+[node name="17" type="Sprite2D" parent="Scenery" unique_id=61718769]
+position = Vector2(-681.99994, 821.00006)
+scale = Vector2(0.20045048, 0.20045045)
+texture = ExtResource("11_0e5br")
